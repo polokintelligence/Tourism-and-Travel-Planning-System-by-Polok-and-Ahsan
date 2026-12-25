@@ -2,12 +2,23 @@
 
 A C++ console application that plans a trip inside Bangladesh within the traveler's budget, from destination to digital ticket.
 
+**Flow:** Details → Destination → Hotel & Food → Activities → Cost → Ticket
+
 Software Development I · Northern University Bangladesh · Department of CSE · December 2026
 
 | Name | Student ID |
 |---|---|
 | Gazani Mahamud Polok | 41230301403 |
 | Ahsanur Zaman | 41220300383 |
+
+## Features
+- Suggests places within your budget
+- Hotel, stay, food and activity selection
+- Cost breakdown with budget check
+- Digital trip ticket saved to a file
+
+## Technologies
+C++11 · Standard Library · Object-Oriented Programming · File Handling
 
 ## Demonstration
 
@@ -37,6 +48,8 @@ Software Development I · Northern University Bangladesh · Department of CSE ·
 
 ## Run
 
+Requires a g++ compiler with C++11 support.
+
 ```bash
 g++ -std=c++11 -o TestProject.exe main.cpp
 ./TestProject.exe
@@ -49,3 +62,8 @@ Only `main.cpp` is compiled; it includes the other files.
 `main.cpp` · `Steps.cpp` (12 steps) · `Database.cpp` (data) · `PlaceInfo.cpp` (classes, costs) · `UserInput.cpp` (helpers)
 
 Built with C++11 and the Standard Library. No database; bookings are saved to `bookings.txt` and tickets to `ticket_<ID>.txt`. Prices and reviews are sample data.
+
+## Future Improvements
+- Graphical interface
+- Database storage
+- Real-time prices and reviews
