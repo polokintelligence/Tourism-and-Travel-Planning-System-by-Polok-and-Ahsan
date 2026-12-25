@@ -1,26 +1,46 @@
-# Tourism & Travel Planning System (Bangladesh)
-**Made by:** Polok and Ahsan
+# Tourism and Travel Planning System
 
-A C++ console application that helps plan a trip to famous places across all 8 divisions of Bangladesh.
+A C++ console application that plans a trip inside Bangladesh within the traveler's budget, from destination to digital ticket.
 
-## Features
-- Traveller profile: name, phone (validated), home division and district, group size, budget, travel date
-- Choose a tour area (near me / whole Bangladesh) and type of place (Beach, Heritage, Nature)
-- Lists only destinations that fit the budget, sorted by distance (haversine distance x 1.3 for roads)
-- Destination overview: weather, best time to visit, safety, sample reviews, tips, nearest hospital and emergency numbers
-- Transport cost options (bus, AC bus, train, launch, air, local ride, rickshaw) using C++ classes and inheritance
+Software Development I · Northern University Bangladesh · Department of CSE · December 2026
+
+| Name | Student ID |
+|---|---|
+| Gazani Mahamud Polok | 41230301403 |
+| Ahsanur Zaman | 41220300383 |
+
+## Demonstration
+
+<table>
+  <tr>
+    <td align="center"><img src="01-main-menu.png" width="420"><br><sub>Main menu</sub></td>
+    <td align="center"><img src="02-step1-details.png" width="420"><br><sub>Step 1 - Details, location and budget</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="03-step3-destinations.png" width="420"><br><sub>Step 3 - Places within the budget</sub></td>
+    <td align="center"><img src="04-step4-overview.png" width="420"><br><sub>Step 4 - Destination overview</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="05-step6-hotel-food.png" width="420"><br><sub>Step 6 - Hotel, stay and food</sub></td>
+    <td align="center"><img src="06-step7-activities.png" width="420"><br><sub>Step 7 - Activities</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="07-step8-cost-breakdown.png" width="420"><br><sub>Step 8 - Cost breakdown and budget check</sub></td>
+    <td align="center"><img src="08-step12-ticket.png" width="420"><br><sub>Step 12 - Digital trip ticket</sub></td>
+  </tr>
+</table>
+
+## Run
+
+```bash
+g++ -std=c++11 -o TestProject.exe main.cpp
+./TestProject.exe
+```
+
+Only `main.cpp` is compiled; it includes the other files.
 
 ## Files
-| File | Contents |
-|---|---|
-| `main.cpp` | Program entry point |
-| `Steps.cpp` | `TravelSystem` class: menu and the trip-planning steps |
-| `Database.cpp` | Districts and destination data |
-| `PlaceInfo.cpp` | `City`, `Destination`, `Transport` classes, cost estimate |
-| `UserInput.cpp` | Input validation, formatting, date and distance helpers |
 
-## Build and run
-```
-g++ -std=c++11 main.cpp -o main
-./main
-```
+`main.cpp` · `Steps.cpp` (12 steps) · `Database.cpp` (data) · `PlaceInfo.cpp` (classes, costs) · `UserInput.cpp` (helpers)
+
+Built with C++11 and the Standard Library. No database; bookings are saved to `bookings.txt` and tickets to `ticket_<ID>.txt`. Prices and reviews are sample data.
