@@ -11,24 +11,29 @@ Software Development I · Northern University Bangladesh · Department of CSE ·
 
 ## Demonstration
 
-<table>
-  <tr>
-    <td align="center"><img src="01-main-menu.png" width="420"><br><sub>Main menu</sub></td>
-    <td align="center"><img src="02-step1-details.png" width="420"><br><sub>Step 1 - Details, location and budget</sub></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="03-step3-destinations.png" width="420"><br><sub>Step 3 - Places within the budget</sub></td>
-    <td align="center"><img src="04-step4-overview.png" width="420"><br><sub>Step 4 - Destination overview</sub></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="05-step6-hotel-food.png" width="420"><br><sub>Step 6 - Hotel, stay and food</sub></td>
-    <td align="center"><img src="06-step7-activities.png" width="420"><br><sub>Step 7 - Activities</sub></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="07-step8-cost-breakdown.png" width="420"><br><sub>Step 8 - Cost breakdown and budget check</sub></td>
-    <td align="center"><img src="08-step12-ticket.png" width="420"><br><sub>Step 12 - Digital trip ticket</sub></td>
-  </tr>
-</table>
+### 1. Main menu
+![Main menu](screenshots/01-main-menu.png)
+
+### 2. Step 1 - Details, location and budget
+![Step 1](screenshots/02-step1-details.png)
+
+### 3. Step 3 - Places within the budget
+![Step 3](screenshots/03-step3-destinations.png)
+
+### 4. Step 4 - Destination overview
+![Step 4](screenshots/04-step4-overview.png)
+
+### 5. Step 6 - Hotel, stay and food
+![Step 6](screenshots/05-step6-hotel-food.png)
+
+### 6. Step 7 - Activities
+![Step 7](screenshots/06-step7-activities.png)
+
+### 7. Step 8 - Cost breakdown and budget check
+![Step 8](screenshots/07-step8-cost-breakdown.png)
+
+### 8. Step 12 - Digital trip ticket
+![Step 12](screenshots/08-step12-ticket.png)
 
 ## Run
 
